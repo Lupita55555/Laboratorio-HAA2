@@ -20,7 +20,7 @@
 
 ### Paso 2: Rastrear el ciclo de vida de un Deployment
 
-[demo-deployment.yaml](02-laboratorio/demo-deployment.yaml)
+[demo-deployment.yaml](../../demo-deployment.yaml)
 
 ![paso2-1](2.1.3.png)
 
@@ -83,9 +83,9 @@ Crearás un **nuevo microservicio** (`inventory-service`) en Quarkus, lo despleg
 
 ### Paso 3: Implementar Endpoint REST en `inventory-service`
 
-[InventoryResource.java](02-laboratorio\proyecto-base-unidad-02\inventory-service\src\main\java\com\ecom\inventory\InventoryResource.java)
+[InventoryResource.java](..\inventory-service\src\main\java\com\ecom\inventory\InventoryResource.java)
 
-[application.properties](02-laboratorio\proyecto-base-unidad-02\inventory-service\src\main\resources\application.properties)
+[application.properties](..\inventory-service\src\main\resources\application.properties)
 
 ![paso3-1](2.2.6.1.png)
 ![paso3-2](2.2.6.2.png)
@@ -93,7 +93,7 @@ Crearás un **nuevo microservicio** (`inventory-service`) en Quarkus, lo despleg
 
 ### Paso 4: Crear Dockerfile
 
-[Dockerfile](02-laboratorio\proyecto-base-unidad-02\inventory-service\Dockerfile)
+[Dockerfile](..\inventory-service\Dockerfile)
 
 ![paso4-1](2.2.7.png)
 
@@ -105,7 +105,7 @@ Crearás un **nuevo microservicio** (`inventory-service`) en Quarkus, lo despleg
 
 ![paso5-1](2.2.10.png)
 
-[deployment-service.yaml](02-laboratorio\proyecto-base-unidad-02\inventory-service\k8s\deployment-service.yaml)
+[deployment-service.yaml](..\inventory-service\k8s\deployment-service.yaml)
 
 ![paso5-2](2.2.11.png)
 
@@ -142,7 +142,7 @@ Crearás un **nuevo microservicio** (`inventory-service`) en Quarkus, lo despleg
 
 ### Paso 8: Demostrar Rolling Update sin downtime
 
-[InventoryResource.java](02-laboratorio\proyecto-base-unidad-02\inventory-service\src\main\java\com\ecom\inventory\InventoryResource.java)
+[InventoryResource.java](..\inventory-service\src\main\java\com\ecom\inventory\InventoryResource.java)
 
 ![paso8-1](2.2.25.1.png)
 ![paso8-2](2.2.25.2.png)
@@ -210,7 +210,7 @@ Externalizarás configuración e implementarás escalamiento automático en la p
 
 ### Paso 1: Crear ConfigMap y Secret para externalizar configuración
 
-[config-secrets.yaml](02-laboratorio\proyecto-base-unidad-02\inventory-service\k8s\config-secrets.yaml)
+[config-secrets.yaml](..\inventory-service\k8s\config-secrets.yaml)
 
 ![paso1-1](2.3.4.png)
 
@@ -220,7 +220,7 @@ Externalizarás configuración e implementarás escalamiento automático en la p
 
 ### Paso 2: Actualizar Deployment para inyectar ConfigMap y Secret)
 
-[deployment-service.yaml](02-laboratorio\proyecto-base-unidad-02\inventory-service\k8s\deployment-service.yaml)
+[deployment-service.yaml](..\inventory-service\k8s\deployment-service.yaml)
 
 ![paso2-1](2.3.7.png)
 
@@ -240,7 +240,7 @@ Externalizarás configuración e implementarás escalamiento automático en la p
 
 ### Paso 5: Configurar Horizontal Pod Autoscaler (HPA)
 
-[hpa.yaml](02-laboratorio\proyecto-base-unidad-02\inventory-service\k8s\hpa.yaml)
+[hpa.yaml](..\inventory-service\k8s\hpa.yaml)
 
 ![paso5-1](2.3.13.png)
 
@@ -248,7 +248,7 @@ Externalizarás configuración e implementarás escalamiento automático en la p
 
 ### Paso 6: Generar carga y observar escalamiento automático
 
-[load-generator.yaml](02-laboratorio\proyecto-base-unidad-02\inventory-service\k8s\load-generator.yaml)
+[load-generator.yaml](..\inventory-service\k8s\load-generator.yaml)
 
 ![paso6-1](2.3.15.png)
 
